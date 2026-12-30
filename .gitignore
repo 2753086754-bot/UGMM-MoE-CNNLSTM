@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.csv
+!Raw_data.csv
+!/Raw_data.csv
+*.npz
+*.tif
+*.pth
+*.pt
+*.pkl
+outputs/
+data/
